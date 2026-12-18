@@ -129,7 +129,7 @@ Como estudante do **6º período de Engenharia de Software**, uno o rigor do mé
     <td width="50%" align="center" valign="top">
       <h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="30" align="center" alt="Robô"> xrles.ia</h3>
       <p>Solução inteligente movida por IA, criada no laboratório para transformar fluxos de leitura, áudio e produtividade.</p>
-      <a href="![Uploading image.png…]()">
+      <a href="https://xrles-ia.vercel.app/">
         <img src="https://img.shields.io/badge/Experimento-Conhecer-EC4899?style=for-the-badge&labelColor=F8FAFC&logo=github&logoColor=EC4899" alt="xrles.ia">
       </a>
     </td>
